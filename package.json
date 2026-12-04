@@ -2,7 +2,7 @@
   "name": "@meddleware/sealed-storage-ui",
   "version": "0.0.54",
   "homepage": "https://docs.meddleware.co.uk/blockchain/sui/sealed-storage/",
-  "description": "Standalone Vue 3 SPA for Sealed Storage — client-side Seal encryption + access-gated, decentralised Walrus storage on Sui.",
+  "description": "Standalone Vue 3 SPA for Sealed Storage \u2014 client-side Seal encryption + access-gated, decentralised Walrus storage on Sui.",
   "author": "Meddleware <dev@meddleware.co.uk>",
   "license": "0BSD",
   "repository": {
