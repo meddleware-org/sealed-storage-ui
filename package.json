@@ -1,6 +1,6 @@
 {
   "name": "@meddleware/sealed-storage-ui",
-  "version": "0.0.54",
+  "version": "0.0.55",
   "homepage": "https://docs.meddleware.co.uk/blockchain/sui/sealed-storage/",
   "description": "Standalone Vue 3 SPA for Sealed Storage — client-side Seal encryption + access-gated, decentralised Walrus storage on Sui.",
   "author": "Meddleware <dev@meddleware.co.uk>",
@@ -54,9 +54,9 @@
   },
   "dependencies": {
     "@meddleware/access-gate-client": "^0.0.14",
-    "@meddleware/design-tokens": "^0.1.14",
+    "@meddleware/design-tokens": "^0.1.15",
     "@meddleware/sealed-storage-client": "^0.0.28",
-    "@meddleware/ui": "^0.1.47",
+    "@meddleware/ui": "^0.1.48",
     "@meddleware/walrus-storage-client": "^0.0.36",
     "@meddleware/web-utils": "^0.0.5",
     "@mysten/sui": "^2.33.2",
