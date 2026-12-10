@@ -53,7 +53,7 @@
     "access": "public"
   },
   "dependencies": {
-    "@meddleware/access-gate-client": "^0.0.14",
+    "@meddleware/access-gate-client": "^0.0.15",
     "@meddleware/design-tokens": "^0.1.16",
     "@meddleware/sealed-storage-client": "^0.0.28",
     "@meddleware/ui": "^0.1.49",
@@ -91,7 +91,7 @@
     "vite": "^8.3.0",
     "vitest": "~5.1.0",
     "vue-eslint-parser": "^10.4.1",
-    "vue-tsc": "~3.3.11"
+    "vue-tsc": "~3.4.1"
   },
   "engines": {
     "node": "^22.18.0 || >=24.12.0"
