@@ -49,7 +49,7 @@ test('sealing stores the ciphertext, shows the manifest and the lifetime, and pu
 // Decrypt: read the ciphertext, ask the wallet to sign, offer the file.
 test('decrypting reads the ciphertext back, asks the wallet to sign, and offers the file', async ({ page }) => {
   await decryptReady(page)
-  await page.getByLabel('Your pass NFT *').fill(`0x${'d4'.repeat(32)}`)
+  await page.getByLabel('Your pass ID *').fill(`0x${'d4'.repeat(32)}`)
   const download = page.waitForEvent('download')
   await page.getByRole('button', { name: 'Decrypt', exact: true }).click()
   expect((await download).suggestedFilename()).toBe('notes.txt')

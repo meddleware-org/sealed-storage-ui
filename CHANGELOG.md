@@ -5,6 +5,12 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); version
 
 ## [Unreleased]
 
+## [0.0.56] - 2026-12-10
+
+### Changed
+
+- Tests follow the client's new labels `Access-gate pass` and `Your pass ID` (FU-0171); the labels ship with the next `@meddleware/sealed-storage-client` release.
+
 ## [0.0.55] - 2026-12-05
 
 ### Added

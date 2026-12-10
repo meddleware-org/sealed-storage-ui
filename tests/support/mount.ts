@@ -25,7 +25,7 @@ export const nftProvider = {
   type: 'nft-gate',
   describe: () => ({
     type: 'nft-gate',
-    label: 'Access-gate NFT',
+    label: 'Access-gate pass',
     help: 'help',
     encryptFields: [{ name: 'gateId', label: 'Access gate ID', kind: 'objectId', required: true }],
     decryptFields: [],

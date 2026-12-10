@@ -41,7 +41,7 @@ describe('encryptParams', () => {
 describe('decryptParams', () => {
   const fields = [
     field({ name: 'gateId', label: 'Access gate ID', kind: 'objectId', required: true }),
-    field({ name: 'nftId', label: 'Your pass NFT', kind: 'objectId', required: true }),
+    field({ name: 'nftId', label: 'Your pass ID', kind: 'objectId', required: true }),
     field({ name: 'soulbound', kind: 'boolean' }),
   ]
 
@@ -61,7 +61,7 @@ describe('decryptParams', () => {
   })
 
   it('refuses a required field that neither the manifest nor the person supplied', () => {
-    expect(() => decryptParams(fields, { gateId: '0xg' }, {})).toThrow('Your pass NFT is required.')
+    expect(() => decryptParams(fields, { gateId: '0xg' }, {})).toThrow('Your pass ID is required.')
     expect(() => decryptParams(fields, undefined, { nftId: '0xn' })).toThrow('Access gate ID is required.')
   })
 })
