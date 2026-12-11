@@ -75,6 +75,9 @@ export async function sealed(page: Page): Promise<void> {
   await confirm(page)
   await page.getByRole('button', { name: 'Encrypt & store' }).click()
   await page.getByRole('button', { name: 'Download manifest' }).waitFor()
+  // The sweep scans what is on screen, and the sticky header partly covers whatever sits behind it (axe's target-size rule counts that as obscured):
+  // pressing the button above scrolled the page down, so the sweep starts from the top, where a visitor reads the result.
+  await page.evaluate(() => window.scrollTo(0, 0))
 }
 
 /** The Decrypt tab with nothing pasted yet. */
